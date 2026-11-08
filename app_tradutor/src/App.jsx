@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./App.css";
-import dados from "./frases.json";
+import dados from "./Frases.json";
 import Quiz from "./Quiz.jsx";
 
 export default function App() {
