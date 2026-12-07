@@ -42,13 +42,15 @@ npm run dev
 <!-- Se o projeto usar npm, troque o trecho acima por: npm install npm run dev -->
 # 📁 Estrutura
 Site-de-exercicios-em-russo-/
+
 ├── app_tradutor/   # Código da aplicação
+
 └── README.md
 
 # 🗺️ Próximos passos
-[ ] Adicionar mais frases e níveis de dificuldade
-[ ] Mostrar a pontuação do aluno ao final
-[ ] Transformar em uma aplicação web completa, com cadastro e histórico
+- [ ] Adicionar mais frases e níveis de dificuldade
+- [ ] Mostrar a pontuação do aluno ao final
+- [ ] Transformar em uma aplicação web completa, com cadastro e histórico
 
 👤 Autor
 
