@@ -36,8 +36,7 @@ git clone https://github.com/Jonathasf-s/Site-de-exercicios-em-russo-.git
 # Entre na pasta do projeto
 cd Site-de-exercicios-em-russo-/app_tradutor
 
-# Abra o index.html no navegador
-# ou use um servidor local, por exemplo:
+### Abra o index.html no navegador ou use um servidor local, por exemplo:
 npm install
 npm run dev
 <!-- Se o projeto usar npm, troque o trecho acima por: npm install npm run dev -->
